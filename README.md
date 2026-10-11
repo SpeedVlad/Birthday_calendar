@@ -241,19 +241,6 @@ def save_events():
         json.dump(events, f)
 ```
 
----
-
-## 🎓 Perfect For Sixth Form Application
-
-This project shows admissions staff:
-- **Problem-Solving** - Creating a useful application
-- **GUI Programming** - Understanding user interfaces
-- **Python Skills** - Writing clean, functional code
-- **User Experience** - Making software easy to use
-- **Debugging** - Handling errors gracefully
-
----
-
 ## 🐛 Troubleshooting
 
 ### "No module named 'tkcalendar'"
